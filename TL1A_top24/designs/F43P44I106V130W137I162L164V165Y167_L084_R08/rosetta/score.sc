@@ -1,0 +1,3 @@
+SEQUENCE: 
+SCORE: total_score complex_normalized           dG_cross dG_cross/dSASAx100 dG_separated dG_separated/dSASAx100 dSASA_hphobic dSASA_int dSASA_polar delta_unsatHbonds hbond_E_fraction hbonds_int   nres_all   nres_int   packstat per_residue_energy_int               sc_value side1_normalized side1_score side2_normalized side2_score description 
+SCORE:       0.000              0.165              0.000              0.000       -8.158                 -0.393      1120.585  2073.756     953.171            17.000            0.794      7.000    576.000     75.000      0.637                  0.476                  0.556            2.644     111.038           -2.282     -75.321 F43P44I106V130W137I162L164V165Y167_L084_R08_0001

@@ -1,0 +1,1 @@
+{"name": "mono021", "modelSeeds": [1], "sequences": [{"protein": {"id": "A", "sequence": "TYTVTVTITANGNTVYNDTVSIASGTSSTLTASIPQSSFFHNWTVTVTVTPAPSTSSLVTVELKDYFDNTLFSDTVSLTNGTATVTIPASVLKPAFWSGEIHKLVITVSDASTSTTLFTLTLDIHVVAD", "unpairedMsa": "", "pairedMsa": "", "templates": []}}], "dialect": "alphafold3", "version": 1}

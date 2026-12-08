@@ -1,0 +1,3 @@
+SEQUENCE: 
+SCORE: total_score complex_normalized           dG_cross dG_cross/dSASAx100 dG_separated dG_separated/dSASAx100 dSASA_hphobic dSASA_int dSASA_polar delta_unsatHbonds hbond_E_fraction hbonds_int   nres_all   nres_int   packstat per_residue_energy_int               sc_value side1_normalized side1_score side2_normalized side2_score description 
+SCORE:       0.000             -0.742              0.000              0.000      -14.864                 -0.625      1134.853  2376.508    1241.655            22.000            0.052      2.000    613.000     82.000      0.642                 -1.591                  0.498           -0.786     -35.382           -2.570     -95.075 hotspot5_expand_L121_r04_0001
