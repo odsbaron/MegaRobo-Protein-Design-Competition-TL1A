@@ -1,5 +1,7 @@
 # 镁伽蛋白质设计比赛TL1A
 
+设计方案见[人 TL1A minibinder 设计方案](docs/TL1A-minibinder-design.md)。
+
 Poreva Open TL1A 挑战的 Top 24 候选复核资料。包内的序列、结构和评分来自计算设计与预测，结合亲和力、表达和阻断活性尚待实验测定。[赛题说明](https://porevaopen.megalaxylab.com/challenges/tl1a)
 
 - [复核说明与筛选标准](TL1A_top24/README.md)
